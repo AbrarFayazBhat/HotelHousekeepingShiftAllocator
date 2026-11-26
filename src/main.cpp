@@ -13,27 +13,6 @@ private:
     int floor = 0;
     static int totalEmployees;
 public:
-    Employee()
-    {
-        employeeId = 0;
-        name = "";
-        shift = "";
-        floor = 0;
-    }
-    Employee(int id, string n, string s, int f)
-    {
-        employeeId = id;
-        name = n;
-        shift = s;
-        floor = f;
-    }
-    Employee(const Employee &e)
-    {
-        employeeId = e.employeeId;
-        name = e.name;
-        shift = e.shift;
-        floor = e.floor;
-    }
     bool input()
     {
         cout << "\nEnter Employee ID: ";
