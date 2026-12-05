@@ -2,9 +2,9 @@
 
 ## About the Project
 
-The Hotel Housekeeping Shift Allocator is a C++ project developed to manage employee details in a hotel housekeeping department. It allows the user to add employees, view records, search for a particular employee, update shift and floor details, and keep employee records stored in a file.
+The Hotel Housekeeping Shift Allocator is a C++ project developed to manage employee details in a hotel housekeeping department. It allows the user to add employees, view records, search for a particular employee, update employee details, delete records and store employee information permanently using file handling.
 
-The project was developed in phases as part of the C++ minor project, with each phase building upon the previous one.
+The project was developed in phases as part of the C++ minor project. Each phase extends the existing program by introducing new concepts and improving its functionality.
 
 ## Features
 
@@ -13,15 +13,21 @@ The project was developed in phases as part of the C++ minor project, with each 
 - Search employees using their Employee ID.
 - Display the total number of employees.
 - Update an employee's shift and floor number.
+- Delete employee records.
+- Display employee records sorted by Employee ID.
 - Store employee records permanently using binary file handling.
 - Prevent duplicate Employee IDs.
 - Validate employee details.
+- Use inheritance and runtime polymorphism.
 
 ## Technologies Used
 
 - C++
 - Object-Oriented Programming (OOP)
 - Binary File Handling
+- Inheritance and Polymorphism
+- Exception Handling and Templates
+- Standard Template Library (STL)
 - Visual Studio Code / Code Editor
 - GCC Compiler
 
@@ -40,7 +46,7 @@ Features developed in CA1:
 - Counting employee records.
 - Basic input validation.
 
-Initially, the employee records were managed in memory.
+Initially, employee records were managed in memory using arrays of objects.
 
 ### CA2 – Persist and Search
 
@@ -57,32 +63,17 @@ New improvements in CA2:
 
 The existing CA1 functionality was retained and extended.
 
-## Project Structure
+### CA3 – Advanced Object-Oriented Programming
 
-```text
-HotelHousekeepingShiftAllocator/
-│
-├── src/
-│   └── main.cpp
-│
-├── data/
-│   └── employees.dat
-│
-├── docs/
-│
-├── tests/
-│
-└── README.md
-```
+In CA3, the project was further extended by introducing additional object-oriented programming concepts and employee record management functionality.
 
-## Binary File
+New improvements in CA3:
 
-The program stores employee records in `employees.dat`. The file is used to save employee details so that the records remain available even after the program is closed.
+- Deleting employee records using file handling.
+- Using a temporary file (`temp.dat`) while deleting records.
+- Introducing inheritance through the `Housekeeper` class derived from the `Employee` class.
+- Using virtual functions to support runtime polymorphism.
+- Implementing function overriding in the derived class.
+- Using a virtual destructor.
 
-## Learning Outcomes
-
-Through this project, I learned how to use classes, objects, functions, arrays, input validation and file handling in C++. I also learned how binary files can be used to store records permanently and how existing records can be searched and updated.
-
-## Conclusion
-
-The Hotel Housekeeping Shift Allocator provides a basic way to manage housekeeping employee records. The project started with simple record management and was later extended with binary file handling to make the records persistent. Each phase improved the existing program while keeping the overall structure of the project consistent.
+These additions improved the program's
